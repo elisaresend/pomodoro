@@ -1,0 +1,38 @@
+# ⏳ Focusyne
+
+**Focusyne** is a focus application based on the **Pomodoro** technique, combined with optional **background music**, designed to help you stay productive through structured intervals.
+
+---
+
+## 🎯 Features
+
+- ⏱ Pomodoro timer with 3 modes:
+  - Focus (25 minutes)
+  - Short Break (5 minutes)
+  - Long Break (15 minutes)
+- 🎵 Optional background music during focus mode
+- 🔔 Automatic alerts for breaks and stretching every 20 minutes
+- 🧘 Smooth, intuitive interface with responsive design
+
+---
+
+## 📌 Project Goals
+
+- Develop a practical **Pomodoro timer** application.  
+- Practice DOM element manipulation using JavaScript/TypeScript.  
+- Use **HTML**, **CSS**, and **TypeScript** in a structured and modular way.  
+- Create a system to switch between focus and break modes.  
+- Implement **audio control** and **visual alerts** to enhance user experience.  
+- Practice good **code organization** and the use of **event listeners**.
+
+---
+
+## 🛠 Technologies Used
+
+- **HTML5**
+- **CSS3** (Reset CSS + custom styling)
+- **TypeScript**
+- **Modular JavaScript**
+- **LocalStorage** (to save tasks locally)
+- **Google Fonts**
+- **Font Awesome**
